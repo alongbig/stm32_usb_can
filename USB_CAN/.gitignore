@@ -1,0 +1,66 @@
+# ----------------------------
+# VS Code 相关（必忽略）
+# ----------------------------
+# VS Code 工作区配置
+.vscode/
+# VS Code 工作区文件（若有）
+*.code-workspace
+# 编辑器临时文件
+*~
+*.swp
+*.swo
+
+# ----------------------------
+# CMake 构建产物（必忽略）
+# ----------------------------
+# 构建目录（默认 build 或自定义目录）
+build/
+build-*/          # 如 build-debug、build-release 等
+out/              # 部分场景下的输出目录
+
+# CMake 生成的临时文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+Makefile          # CMake 生成的 Makefile
+*.cmake           # 自动生成的 .cmake 文件（用户编写的需保留，这里忽略自动生成的）
+
+# ----------------------------
+# 编译中间文件（必忽略）
+# ----------------------------
+# 目标文件
+*.o
+*.obj
+# 可执行文件和固件
+*.elf
+*.hex
+*.bin
+# 链接映射和列表文件
+*.map
+*.lst
+# 依赖文件
+*.d
+# 预编译文件
+*.i
+*.s
+# STM32CubeIDE 或其他 IDE 配置（.settings 目录通常是IDE自动生成，无需跟踪）
+.settings/
+
+# 其他工具生成的临时文件
+.clangd          # clangd 索引配置（本地环境相关）
+.mxproject       # CubeMX 项目缓存文件（非核心 .ioc 文件）
+# ----------------------------
+# STM32 相关（按需忽略）
+# ----------------------------
+# CubeMX 临时文件
+mx.scratch/
+*.ioc.bak         # CubeMX 自动备份的 .ioc 文件
+# HAL/LL 库自动生成的冗余文件（若有，如未手动修改的 msp 文件可忽略，按需调整）
+# stm32*/stm32f4xx_hal_msp.c  # 仅当自动生成且不修改时忽略
+
+# ----------------------------
+# 系统临时文件（必忽略）
+# ----------------------------
+.DS_Store         # macOS
+Thumbs.db         # Windows
